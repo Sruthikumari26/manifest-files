@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: mycm
+  namespace: argocd
+data:
+  APP_NAME: "Swiggy"
+  APP_ENV: "production"
+  DB_HOST: "mysql"
+  LOG_LEVEL: "info"
