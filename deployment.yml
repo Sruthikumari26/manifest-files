@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mydeploy
+  namespace: argocd
+  labels:
+    app: swiggy
+    version: Blue
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: swiggy
+      version: Blue
+  template:
+    metadata:
+      labels:
+        app: swiggy
+        version: Blue
+    spec:
+      containers:
+        - name: cont-1
+          image: nginx
+          ports:
+            - containerPort: 80
