@@ -20,6 +20,6 @@ spec:
     spec:
       containers:
         - name: cont-1
-          image: httpd
+          image: sruthikumari94/babylearningapp:flask-v1
           ports:
-            - containerPort: 80
+            - containerPort: 5000
